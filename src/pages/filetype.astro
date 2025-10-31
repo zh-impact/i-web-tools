@@ -1,0 +1,20 @@
+---
+import Layout from "../layouts/Layout.astro";
+---
+
+<Layout>
+  <h1>File Type</h1>
+  <input type="file" class="file-input" />
+  <pre id="filetype"></pre>
+</Layout>
+
+<script>
+  const filetype = document.querySelector("#filetype")!;
+
+  document.querySelector("input[type=file]")!.addEventListener("change", () => {
+    const file =
+      document.querySelector<HTMLInputElement>("input[type=file]")!.files![0];
+    const type = file.type;
+    filetype.textContent = type;
+  });
+</script>
