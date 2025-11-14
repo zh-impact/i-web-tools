@@ -1,5 +1,4 @@
 ---
-import Welcome from "../components/Welcome.astro";
 import Layout from "../layouts/Layout.astro";
 
 // Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
@@ -7,5 +6,47 @@ import Layout from "../layouts/Layout.astro";
 ---
 
 <Layout>
-  <Welcome />
+  <h1 class="text-3xl text-center font-bold mb-4">My useful web tools</h1>
+
+  <div class="grid grid-cols-2 gap-4">
+    <div class="card bg-base-100 card-lg shadow-sm">
+      <div class="card-body">
+        <h2 class="card-title">Secrets generator</h2>
+        <p>Generate random secrets</p>
+        <div class="justify-end card-actions">
+          <a href="/secrets" class="btn btn-primary">Generate</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="card bg-base-100 card-lg shadow-sm">
+      <div class="card-body">
+        <h2 class="card-title">Show your clipboard</h2>
+        <p>See what's in your clipboard</p>
+        <div class="justify-end card-actions">
+          <a href="/clipboard" class="btn btn-primary">Show</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="card bg-base-100 card-lg shadow-sm">
+      <div class="card-body">
+        <h2 class="card-title">Inspect file type</h2>
+        <p>See what's in your clipboard</p>
+        <div class="justify-end card-actions">
+          <a href="/filetype" class="btn btn-primary">Show</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="card bg-base-100 card-lg shadow-sm">
+      <div class="card-body">
+        <h2 class="card-title">Secrets generator</h2>
+        <p>Generate random secrets</p>
+        <div class="justify-end card-actions">
+          <a href="/secrets" class="btn btn-primary">Generate</a>
+        </div>
+      </div>
+    </div>
+  </div>
 </Layout>
